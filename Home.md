@@ -35,13 +35,6 @@ Bu proje [![Static Badge](https://img.shields.io/badge/MIT-Licencse-green)](http
 
 ---
 
-#### We're Hirig
-
-
-![Static Badge](https://img.shields.io/badge/Careers-Page-green)
-
-
----
 
 #### About
 
