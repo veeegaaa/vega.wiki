@@ -3,7 +3,7 @@
 ![Static Badge](https://img.shields.io/badge/Docs-Page-green)
 ![Static Badge](https://img.shields.io/badge/Status-Page-green)
 ![Static Badge](https://img.shields.io/badge/Download-Page-green)
-![Static Badge](https://img.shields.io/badge/FAQ-Page-green)
+[![Static Badge](https://img.shields.io/badge/FAQ-Page-green)](https://github.com/veeegaaa/vega/wiki/FAQ)
 
 
 
