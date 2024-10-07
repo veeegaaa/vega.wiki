@@ -1,5 +1,5 @@
 # Vega
-![Static Badge](https://img.shields.io/badge/Features-page-green)
+[![Static Badge](https://img.shields.io/badge/Features-page-green)](https://github.com/veeegaaa/vega/wiki/Features-Page)
 ![Static Badge](https://img.shields.io/badge/Docs-Page-green)
 ![Static Badge](https://img.shields.io/badge/Status-Page-green)
 ![Static Badge](https://img.shields.io/badge/Download-Page-green)
