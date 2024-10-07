@@ -48,7 +48,7 @@ Bu proje [![Static Badge](https://img.shields.io/badge/MIT-Licencse-green)](http
 ![Static Badge](https://img.shields.io/badge/Brands-Resources-green)
 [![Static Badge](https://img.shields.io/badge/Careers-Page-green)](https://github.com/veeegaaa/vega/wiki/Careers-Page)
 [![Static Badge](https://img.shields.io/badge/Press-Room-green)](https://github.com/veeegaaa/vega/wiki/Press-Roam)
-![Static Badge](https://img.shields.io/badge/Blog-blue)
+[![Static Badge](https://img.shields.io/badge/Blog-blue)](https://medium.com/@veeeeeeegaaaaaaa)
 ![Static Badge](https://img.shields.io/badge/Events-blue)
 
 
