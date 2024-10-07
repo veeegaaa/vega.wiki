@@ -29,7 +29,7 @@
 
 #### License 
 Bu proje [![Static Badge](https://img.shields.io/badge/MIT-Licencse-green)](https://mit-license.org/)
- ile lisanslanmıştır. Daha fazla bilgi için ![Static Badge](https://img.shields.io/badge/Licences.md-blue)
+ ile lisanslanmıştır. Daha fazla bilgi için [![Static Badge](https://img.shields.io/badge/Licences.md-blue)](https://github.com/veeegaaa/vega/wiki/The-MIT-License-(MIT))
  dosyasına bakın.
 
 
