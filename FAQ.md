@@ -1,5 +1,4 @@
-## Genel Sorular
-
+### Vega General Faq
 -  **What Is Vega ?**
    - Markdown, metinleri HTML'e dönüştürmek için kullanılan hafif bir işaretleme dilidir.
 
