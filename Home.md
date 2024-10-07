@@ -19,7 +19,7 @@
 ---
 
 #### Social Media Platforms
-[![x](https://img.shields.io/badge/vega-999999?style=plastic&logo=x&label=x&labelColor=333333)](https://www.google.com)
+[![x](https://img.shields.io/badge/vega-999999?style=plastic&logo=x&label=x&labelColor=333333)](https://x.com/veeeegaaaa)
 
 
 
